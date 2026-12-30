@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmGuard | Weather Farming Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🌾 FarmGuard</div>
+        <div class="nav-label">SMART AGRICULTURE SIMULATOR</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div>
+                <p class="tag">CLIMATE AWARE FARMING</p>
+                <h1>Protect Your Crops.<br>
+                    Prepare for Extreme Weather.</h1>
+                <p class="hero-text">
+                    Explore how extreme weather conditions affect
+                    agricultural crops through an interactive simulation.
+                </p>
+            </div>
+            <div class="hero-icon">🌱</div>
+        </section>
+
+        <section class="section-heading">
+            <div>
+                <h2>Weather Impact Simulator</h2>
+                <p>Choose your farming conditions to begin.</p>
+            </div>
+            <span class="live-label">● SIMULATION ACTIVE</span>
+        </section>
+
+        <section class="simulator">
+
+            <div class="input-card">
+                <h3>🌿 Select Your Crop</h3>
+                <label for="crop">Choose crop type</label>
+                <select id="crop">
+                    <option value="rice">Rice</option>
+                    <option value="wheat">Wheat</option>
+                    <option value="maize">Maize</option>
+                    <option value="cotton">Cotton</option>
+                </select>
+
+                <h3 class="second-heading">🌦️ Weather Condition</h3>
+                <label for="weather">Select extreme weather</label>
+                <select id="weather">
+                    <option value="heatwave">☀️ Heatwave</option>
+                    <option value="flood">🌧️ Flood</option>
+                    <option value="drought">🌵 Drought</option>
+                    <option value="storm">🌪️ Storm</option>
+                </select>
+
+                <h3 class="second-heading">⚠️ Weather Severity</h3>
+                <label for="severity">Choose severity level</label>
+                <select id="severity">
+                    <option value="mild">Mild</option>
+                    <option value="moderate" selected>Moderate</option>
+                    <option value="severe">Severe</option>
+                </select>
+
+                <button id="simulateBtn">Run Weather Simulation →</button>
+            </div>
+
+            <div class="result-card">
+                <h3>📊 Simulation Results</h3>
+                <div class="result-placeholder" id="placeholder">
+                    <div class="big-icon">🌾</div>
+                    <h2>Ready to Simulate?</h2>
+                    <p>Select a crop and weather condition, then click the simulation button to see the results.</p>
+                </div>
+
+                <div id="results" hidden>
+                    <div class="result-summary">
+                        <span>Estimated Crop Yield Loss</span>
+                        <strong id="loss">0%</strong>
+                    </div>
+
+                    <div class="progress-label">
+                        <span>Crop Damage</span>
+                        <span id="damageText">0%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div id="damageBar" class="progress-fill"></div>
+                    </div>
+
+                    <div class="progress-label">
+                        <span>Remaining Crop Health</span>
+                        <span id="healthText">100%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div id="healthBar" class="progress-fill health-fill"></div>
+                    </div>
+
+                    <div class="result-details">
+                        <p><strong>Selected Crop:</strong> <span id="cropResult"></span></p>
+                        <p><strong>Weather:</strong> <span id="weatherResult"></span></p>
+                        <p><strong>Severity:</strong> <span id="severityResult"></span></p>
+                        <p><strong>Crop Condition:</strong> <span id="condition"></span></p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="recommendation-card">
+            <h2>💡 Farmer Protection Recommendations</h2>
+            <p id="recommendation">
+                Run a simulation to receive useful recommendations for protecting your crops.
+            </p>
+        </section>
+
+        <section class="weather-section">
+            <h2>Understanding Extreme Weather</h2>
+            <div class="weather-grid">
+                <div class="weather-card">
+                    <div>☀️</div>
+                    <h3>Heatwave</h3>
+                    <p>High temperatures can cause water loss, wilting and poor crop growth.</p>
+                </div>
+                <div class="weather-card">
+                    <div>🌧️</div>
+                    <h3>Flood</h3>
+                    <p>Excess water can damage roots, wash away nutrients and destroy crops.</p>
+                </div>
+                <div class="weather-card">
+                    <div>🌵</div>
+                    <h3>Drought</h3>
+                    <p>Low rainfall causes water shortages and reduces crop productivity.</p>
+                </div>
+                <div class="weather-card">
+                    <div>🌪️</div>
+                    <h3>Storm</h3>
+                    <p>Strong winds and heavy rain can break plants and damage fields.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>🌾 FarmGuard</h3>
+        <p>Extreme Weather Impact on Farming Simulator</p>
+        <p>Mini Project | HTML • CSS • JavaScript</p>
+        <p>Designed for agricultural awareness and learning.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
